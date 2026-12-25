@@ -1,3 +1,5 @@
+<img src="docs/icon.svg" width="96" height="96" alt="">
+
 # Ableton Helper
 
 An AI arrangement assistant for Ableton Live 12. You make the loops; Claude turns them into a full, genre-shaped arrangement in Arrangement View — in one batch, in seconds.
